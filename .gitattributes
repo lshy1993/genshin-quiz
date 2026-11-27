@@ -1,2 +1,4 @@
 # filepath: .gitattributes
 * text eol=lf
+# bun 的二进制锁文件不能被换行符规范化
+bun.lockb binary
